@@ -10,13 +10,13 @@ icon: door-closed
 
 AI Gateway on Yottalabs is a unified API aggregator that brings together models from Google DeepMind, ByteDance, Z.AI, and more under one roof.
 
-<figure><img src="../../.gitbook/assets/image (75).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (237).png" alt=""><figcaption></figcaption></figure>
 
 The category tabs at the top of the model list let you quickly filter models by type — choose from `All`, `LLM`, `Text-To-Image`, `Text-To-Video`, `Image-To-Video`, or browse by `Publishers` using the dropdown.
 
-<figure><img src="../../.gitbook/assets/image (74).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (236).png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/image (1) (1) (1) (1).png" alt="" width="110"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (24).png" alt="" width="110"><figcaption></figcaption></figure>
 
 
 
@@ -32,7 +32,7 @@ Nano Banana Pro is Google DeepMind's text-to-image model built for precision and
 
 #### :banana:**Playground**
 
-<figure><img src="../../.gitbook/assets/image (3) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (42).png" alt=""><figcaption></figcaption></figure>
 
 The Playground is your zero-setup sandbox. No API key configuration, no environment setup — just type a prompt and run it!
 
@@ -101,7 +101,7 @@ The Playground is your zero-setup sandbox. No API key configuration, no environm
   * **Resolution** sets the output quality: `1K`, `2K`, or `4K`. Higher resolution means more detail and larger file size. For quick prototyping, 1K is fine. For anything going into production — print, large-format display, or high-DPI screens — go 2K or 4K.
   * **Output Format** is straightforward: `PNG` for lossless quality with transparency support, `JPEG` for smaller file sizes when you don't need a transparent background. **When in doubt, PNG is the safer default.**
 
-<figure><img src="../../.gitbook/assets/image (4) (1) (1).png" alt="" width="440"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (43).png" alt="" width="440"><figcaption></figcaption></figure>
 
 * **Run**: Hit **Run** to generate.
 * **Output & Download**: Generated images render directly in the panel. Use the download icon in the top-right corner of the output to save your result locally.
@@ -111,7 +111,7 @@ The Playground is your zero-setup sandbox. No API key configuration, no environm
 
 #### :banana:**Providers**
 
-<figure><img src="../../.gitbook/assets/image (6) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (45).png" alt=""><figcaption></figcaption></figure>
 
 Different providers may vary in latency, throughput, or price. You don't need to manage any of this manually — Yotta Labs automatically routes your requests to the most suitable provider based on your prompt and parameters.
 
@@ -155,7 +155,7 @@ python run.py
 
 You'll see status updates printed in the terminal as the job processes:
 
-<figure><img src="../../.gitbook/assets/image (201).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (211).png" alt=""><figcaption></figcaption></figure>
 {% endstep %}
 
 {% step %}
@@ -165,7 +165,7 @@ Once the job completes, the terminal prints a URL starting with `https://`. Sele
 
 Paste the URL into your browser and hit Enter. The image will load directly in the browser.
 
-<figure><img src="../../.gitbook/assets/image (199).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (209).png" alt=""><figcaption></figcaption></figure>
 {% endstep %}
 {% endstepper %}
 
@@ -220,7 +220,7 @@ Include inline comments and a usage example at the bottom."
 
 Requests to Claude Sonnet are routed through Anthropic's inference endpoints. AI Gateway handles authentication and rate limit management automatically — no Anthropic API key is required on your end.&#x20;
 
-<figure><img src="../../.gitbook/assets/image (89).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (238).png" alt=""><figcaption></figcaption></figure>
 
 ***
 
@@ -287,7 +287,7 @@ The mood is [mood]. Lighting: [lighting type]."
 
 > **Example:** European villa outdoor terrace scene. A dining table covered with a blue-and-white checkered tablecloth. A young white woman sits barefoot beside the table, wearing a blue-and-white striped short-sleeve shirt, khaki shorts, and a brown belt. Opposite her sits a young white man in a white T-shirt. The camera slowly pushes in. The woman gently swirls a glass of juice, gazing toward the distant woods, and says, "These trees will turn yellow in a month, won't they?"
 
-<figure><img src="../../.gitbook/assets/image (98).png" alt="" width="375"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (239).png" alt="" width="375"><figcaption></figcaption></figure>
 
 {% file src="../../.gitbook/assets/video-1778552894813.mp4" %}
 
@@ -511,7 +511,7 @@ The overall feel is [mood or style]."
 
 > **Example (portrait):** Slight breeze lifts the subject's hair. Her gaze shifts subtly left. The camera holds steady with a very slow zoom in. Cinematic, golden hour warmth.
 
-<figure><img src="../../.gitbook/assets/image (111).png" alt="" width="375"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (240).png" alt="" width="375"><figcaption></figcaption></figure>
 
 {% file src="../../.gitbook/assets/video-1778553754514.mp4" %}
 

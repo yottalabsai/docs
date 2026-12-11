@@ -277,7 +277,7 @@ UI assets are automatically built when the container starts. If you encounter is
 3. Fill in the App Name and Description.
 4. Upload an App Icon.
 
-<figure><img src="../../.gitbook/assets/image (126).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (146).png" alt=""><figcaption></figcaption></figure>
 
 #### 2. Obtain Credentials
 
@@ -287,7 +287,7 @@ UI assets are automatically built when the container starts. If you encounter is
 
 #### 3. Configure Permissions
 
-<figure><img src="../../.gitbook/assets/image (127).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (147).png" alt=""><figcaption></figcaption></figure>
 
 Navigate to the Permission Management page and import the following configuration:
 
@@ -323,16 +323,16 @@ Navigate to the Permission Management page and import the following configuratio
 2. Toggle on `Add Bot -> Enable`.
 3. Configure the Bot Name.
 
-<figure><img src="../../.gitbook/assets/image (128).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (148).png" alt=""><figcaption></figcaption></figure>
 
 #### 5. Configure Event Subscription
 
-<figure><img src="../../.gitbook/assets/image (130).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (150).png" alt=""><figcaption></figcaption></figure>
 
 1. Navigate to the `Event Subscription` page.
 2. Select Receive events via `persistent connection` (WebSocket mode).
 
-<figure><img src="../../.gitbook/assets/image (129).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (149).png" alt=""><figcaption></figcaption></figure>
 
 ***
 
@@ -378,7 +378,7 @@ _Run this script; once you see a successful ping, the connection is established.
 
 #### 6. Publish the Application
 
-<figure><img src="../../.gitbook/assets/image (131).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (151).png" alt=""><figcaption></figcaption></figure>
 
 1. Go to the `Version Management & Release` page.
 2. `Create` a version and fill in the details.

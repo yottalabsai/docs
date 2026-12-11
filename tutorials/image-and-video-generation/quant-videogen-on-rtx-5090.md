@@ -85,7 +85,7 @@ Video Model KV Cache Distribution (Extremely Non-Uniform):
 
 To address this challenge, researchers from UC Berkeley, MIT, NVIDIA, Amazon, and University of Texas at Austin introduce Quant VideoGen, an innovative framework that exploits the inherent spatial-temporal redundancy in video content. The key insight is that adjacent video frames and spatially nearby regions exhibit high similarity, enabling aggressive compression.
 
-<figure><img src="../../.gitbook/assets/image (35).png" alt=""><figcaption><p>Figure from <a href="https://arxiv.org/abs/2602.02958">Xi et al., 2026</a></p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (231).png" alt=""><figcaption><p>Figure from <a href="https://arxiv.org/abs/2602.02958">Xi et al., 2026</a></p></figcaption></figure>
 
 The solution comprises two main components:&#x20;
 
@@ -266,7 +266,7 @@ bash scripts/Self-Forcing/run_qvg.sh
 
 Output videos are saved to `~/Quant-VideoGen/results/`.
 
-<figure><img src="../../.gitbook/assets/image (47).png" alt="" width="508"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (232).png" alt="" width="508"><figcaption></figcaption></figure>
 
 ***
 
@@ -471,7 +471,7 @@ else:
 
 Check one of our ouput files  `segment_2`
 
-<figure><img src="../../.gitbook/assets/image (50).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (233).png" alt=""><figcaption></figcaption></figure>
 
 {% file src="../../.gitbook/assets/segment_2.mp4" %}
 

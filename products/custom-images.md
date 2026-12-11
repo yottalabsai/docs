@@ -130,7 +130,7 @@ After building and pushing your custom image to your registry:
 Then append any other commands you need.
 {% endhint %}
 
-<figure><img src="../.gitbook/assets/image (203).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (213).png" alt=""><figcaption></figcaption></figure>
 
 Your Pod will now run using your custom-built image — with full SSH and JupyterLab access.
 

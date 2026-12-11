@@ -2,7 +2,7 @@
 icon: d
 ---
 
-# Running DFlash with Qwen3.6-35B-A3B with RTX PRO 6000
+# Running DFlash with Qwen3.6-35B-A3B on RTX PRO 6000
 
 **DFlash** is a speculative decoding framework from [Z Lab](https://z-lab.ai/projects/dflash/) that uses a lightweight block diffusion model to draft multiple tokens in parallel, delivering **up to 6× lossless inference acceleration** over standard autoregressive decoding — and up to 2.5× faster than EAGLE-3. This guide walks you through deploying `Qwen3.6-35B-A3B` with DFlash on a Yotta Labs GPU Pod, using the `pod-templates-jupyterlab` template.
 
@@ -38,7 +38,7 @@ icon: d
 * On the **GPU Selection** page, choose **RTX PRO 6000/H200/2\*RTX5090**.
 * Under **Pod Template**, select Dflash.
 
-<figure><img src="../../.gitbook/assets/image (26).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (229).png" alt=""><figcaption></figcaption></figure>
 
 *   Configure the following settings:
 

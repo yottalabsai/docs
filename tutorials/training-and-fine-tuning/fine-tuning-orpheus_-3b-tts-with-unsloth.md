@@ -55,7 +55,7 @@ model, tokenizer = FastLanguageModel.from_pretrained(
 
 You'll see something like this :arrow\_down: This indicates that unsloth has successfully started and loaded the model's safetensors.
 
-<figure><img src="../../.gitbook/assets/image (22).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (58).png" alt=""><figcaption></figcaption></figure>
 {% endstep %}
 
 {% step %}
@@ -302,9 +302,9 @@ trainer_stats = trainer.train()
 
 Grab a coffee - this will take a while. After training, check out the stats:
 
-<figure><img src="../../.gitbook/assets/image (28).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (61).png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/image (27).png" alt="" width="139"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (60).png" alt="" width="139"><figcaption></figcaption></figure>
 
 ```python
 used_memory = round(torch.cuda.max_memory_reserved() / 1024 / 1024 / 1024, 3)
@@ -468,7 +468,7 @@ for i in range(len(my_samples)):
         print(f"   → Play the audio file directly: {output_path}")
 ```
 
-<figure><img src="../../.gitbook/assets/image (29).png" alt="" width="277"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (62).png" alt="" width="277"><figcaption></figcaption></figure>
 
 How does it sound :hugging: ?If it's not great, you might need to:
 

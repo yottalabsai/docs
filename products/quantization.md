@@ -50,11 +50,11 @@ Memory usage drops from 32-bit float (4 bytes) to 8-bit integer (1 byte)—**75%
 
 * Click the deploy button on the right side of the page.
 
-<figure><img src="../.gitbook/assets/image (215).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (220).png" alt=""><figcaption></figcaption></figure>
 
 * Check your in-progress/history tasks here.
 
-<figure><img src="../.gitbook/assets/image (216).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (221).png" alt=""><figcaption></figcaption></figure>
 
 
 

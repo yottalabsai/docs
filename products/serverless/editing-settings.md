@@ -9,17 +9,17 @@ Only deployments in the **Stopped** state can be edited.
     * Click the **⋮ (Menu)** on the top-right corner of the card.
     * Select **View Config** to open the configuration modal.
 
-    <figure><img src="../../.gitbook/assets/image (183).png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../../.gitbook/assets/image (195).png" alt=""><figcaption></figcaption></figure>
 * Scroll to the bottom of the page and you will see the **Edit** button
 
-<figure><img src="../../.gitbook/assets/image (186).png" alt="" width="375"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (197).png" alt="" width="375"><figcaption></figcaption></figure>
 
 * Modify parameters as needed and click **Save**.
 
-<figure><img src="../../.gitbook/assets/image (187).png" alt="" width="375"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (198).png" alt="" width="375"><figcaption></figcaption></figure>
 
 * Restart the deployment via the **Run** button to apply the changes.
 
-<figure><img src="../../.gitbook/assets/image (188).png" alt="" width="153"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (199).png" alt="" width="153"><figcaption></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/image (189).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (200).png" alt=""><figcaption></figcaption></figure>

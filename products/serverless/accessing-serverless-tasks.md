@@ -6,9 +6,9 @@ Only tasks in the **Running** state can be accessed.
 
 * Click the **Running** card to open the detailed page and find the endpoint URL.
 
-<figure><img src="../../.gitbook/assets/image (178).png" alt="" width="563"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (191).png" alt="" width="563"><figcaption></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/image (181).png" alt="" width="563"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (194).png" alt="" width="563"><figcaption></figcaption></figure>
 
 Example: Access via `curl`
 

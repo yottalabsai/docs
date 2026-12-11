@@ -2,7 +2,7 @@
 
 ### Navigating to Buckets
 
-<figure><img src="../../.gitbook/assets/image (3).png" alt="" width="143"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (4).png" alt="" width="143"><figcaption></figcaption></figure>
 
 ***
 
@@ -12,7 +12,7 @@ After selecting **Buckets** from the navigation, you will land on the Buckets Li
 
 #### Table Columns
 
-<figure><img src="../../.gitbook/assets/image (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (5).png" alt=""><figcaption></figcaption></figure>
 
 | COLUMN             | DESCRIPTION                                                                                 |
 | ------------------ | ------------------------------------------------------------------------------------------- |
@@ -28,7 +28,7 @@ After selecting **Buckets** from the navigation, you will land on the Buckets Li
 
 ### + Creating a New Bucket
 
-<figure><img src="../../.gitbook/assets/image (2) (1).png" alt="" width="291"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (6).png" alt="" width="291"><figcaption></figcaption></figure>
 
 
 
@@ -47,11 +47,11 @@ Click the **+ Create** button in the top-right corner of the Buckets List page t
 
 Clicking the name of any bucket in the list opens the **Bucket Detail** page. This page shows all files stored within that specific bucket and provides tools to upload new files.
 
-<figure><img src="../../.gitbook/assets/image (3) (1).png" alt="" width="563"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (7).png" alt="" width="563"><figcaption></figcaption></figure>
 
 #### Table Columns
 
-<figure><img src="../../.gitbook/assets/image (5).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (9).png" alt=""><figcaption></figcaption></figure>
 
 | COLUMN                 | DESCRIPTION                                                                                                                             |
 | ---------------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
@@ -68,11 +68,11 @@ Clicking the name of any bucket in the list opens the **Bucket Detail** page. Th
 
 To upload files into a bucket, navigate to the desired bucket by clicking its name, then click the **Upload** button.
 
-<figure><img src="../../.gitbook/assets/image (4).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (8).png" alt=""><figcaption></figcaption></figure>
 
 #### Upload Dialog
 
-<figure><img src="../../.gitbook/assets/image (6).png" alt="" width="375"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (10).png" alt="" width="375"><figcaption></figcaption></figure>
 
 The dialog contains a drag-and-drop area with the following constraints:
 

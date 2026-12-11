@@ -25,23 +25,23 @@ By default, the system displays Pods with an **In Progress** status, which inclu
   * **Insufficient system resources**
   * **Invalid image configuration**
 
-<figure><img src="../.gitbook/assets/image (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (27).png" alt=""><figcaption></figcaption></figure>
 
 *   There are buttons you can use at the bottom:
 
     * :link: `Connect` You can connect your machine to specific ports, such as 8888 for Jupyter Notebook. We currently support both **SSH** and **HTTP** ports.
 
-    <figure><img src="../.gitbook/assets/image (1) (1) (1) (1) (1) (1).png" alt="" width="438"><figcaption></figcaption></figure>
+    <figure><img src="../.gitbook/assets/image (28).png" alt="" width="438"><figcaption></figcaption></figure>
 
-    <figure><img src="../.gitbook/assets/image (10) (1).png" alt="" width="443"><figcaption></figcaption></figure>
+    <figure><img src="../.gitbook/assets/image (36).png" alt="" width="443"><figcaption></figcaption></figure>
 
     * :notepad\_spiral: `Log` You can check the container logs to view its current status and identify any errors or issues.
 
-    <figure><img src="../.gitbook/assets/image (3) (1) (1) (1).png" alt="" width="563"><figcaption></figcaption></figure>
+    <figure><img src="../.gitbook/assets/image (30).png" alt="" width="563"><figcaption></figcaption></figure>
 
     * :chart\_with\_upwards\_trend:`Metrics` This provides real-time monitoring of GPU, CPU, memory, and storage usage to help you track system performance and resource utilization.
 
-    <figure><img src="../.gitbook/assets/image (155).png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../.gitbook/assets/image (171).png" alt=""><figcaption></figcaption></figure>
 * Click the **History** tab to view Pods that have completed within the last 24 hours, which includes:
   * `Terminated` – The Pod has been deleted.
   *   `Failed` – Deployment failed. Common causes:
@@ -49,7 +49,7 @@ By default, the system displays Pods with an **In Progress** status, which inclu
       * Insufficient system resources
       * Invalid image configuration
 
-      <figure><img src="../.gitbook/assets/image (4) (1).png" alt="" width="275"><figcaption></figcaption></figure>
+      <figure><img src="../.gitbook/assets/image (31).png" alt="" width="275"><figcaption></figcaption></figure>
 * There is a search bar where you can use Pod name to find your Pod (fuzzy search supported). You can also use **Pod Status** or **GPU Type** to filter Pods.
 
 ## ⚙️ Deploying a Pod
@@ -68,12 +68,12 @@ By default, the system displays Pods with an **In Progress** status, which inclu
 
     * Choose a GPU model suitable for your workload.
 
-    <figure><img src="../.gitbook/assets/image (5) (1).png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../.gitbook/assets/image (32).png" alt=""><figcaption></figcaption></figure>
 *   **Configure Pod**
 
     * Fill in required parameters (fields marked with **`*`** are mandatory).
 
-    <figure><img src="../.gitbook/assets/image (7) (1).png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../.gitbook/assets/image (33).png" alt=""><figcaption></figcaption></figure>
 
 **Image Requirements**
 
@@ -87,7 +87,7 @@ Here are a few requirements if you want to build your custom image:
 5. **Deploy**\
    Click **Deploy** to complete the process.
 
-<figure><img src="../.gitbook/assets/image (8) (1).png" alt="" width="302"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (34).png" alt="" width="302"><figcaption></figcaption></figure>
 
 ## 💾 **System Volume**
 
@@ -124,7 +124,7 @@ System volume is set to 100GB by default.
 * **Persisting Configurations:** Saving changes made in `/etc`.
 * **Retaining Logs:** Keeping logs in `/var` for a specific period.
 
-<figure><img src="../.gitbook/assets/image (9) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (35).png" alt=""><figcaption></figcaption></figure>
 
 ## 🔌 Connecting to Your Pod
 
@@ -134,7 +134,7 @@ Once the Pod is launched:
 * Availability depends on the **port configuration** defined at deployment.
 * When the container port is **Ready**, the status will update automatically.
 
-<figure><img src="../.gitbook/assets/image (10) (1).png" alt="" width="443"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (36).png" alt="" width="443"><figcaption></figcaption></figure>
 
 ## 📜 Viewing Logs
 
@@ -144,7 +144,7 @@ Once the Pod is launched:
 
 This helps with debugging deployment or runtime issues.
 
-<figure><img src="../.gitbook/assets/image (12) (1).png" alt="" width="563"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (37).png" alt="" width="563"><figcaption></figcaption></figure>
 
 ## 🧊 Pausing or Terminating Pods
 

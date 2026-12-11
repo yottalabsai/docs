@@ -1,7 +1,7 @@
 # 3DGRUT on A100: Build your own 3D Scene Reconstruction
 
 > Created based on [https://github.com/nv-tlabs/3dgrut](https://github.com/nv-tlabs/3dgrut)\
-> &#xNAN;_&#x4E;VIDIA 3DGRUT · SIGGRAPH Asia 2024 / CVPR 2025_
+> _&#x4E;VIDIA 3DGRUT · SIGGRAPH Asia 2024 / CVPR 2025_
 
 ***
 
@@ -255,7 +255,7 @@ Training will produce:
 
 #### Example Training Results
 
-<figure><img src="../../.gitbook/assets/image (123).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (242).png" alt=""><figcaption></figcaption></figure>
 
 ### 6.View the Traning Results
 
@@ -313,7 +313,7 @@ On startup you may see a black screen. This is normal. Use your mouse to navigat
 
 Navigate to the training camera views to see the reconstructed scene.
 
-<figure><img src="../../.gitbook/assets/image (117).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (241).png" alt=""><figcaption></figcaption></figure>
 
 ***
 

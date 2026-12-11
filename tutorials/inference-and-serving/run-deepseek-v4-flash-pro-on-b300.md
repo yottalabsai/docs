@@ -155,7 +155,7 @@ ls /home/ubuntu/models/deepseek-v4-pro/config.json  # must exist
 
 Decide which image to use based on what GPUs you chose:
 
-<figure><img src="../../.gitbook/assets/image (33).png" alt="" width="563"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (230).png" alt="" width="563"><figcaption></figcaption></figure>
 
 > Chart from [https://docs.sglang.io/cookbook/autoregressive/DeepSeek/DeepSeek-V4](https://docs.sglang.io/cookbook/autoregressive/DeepSeek/DeepSeek-V4)
 

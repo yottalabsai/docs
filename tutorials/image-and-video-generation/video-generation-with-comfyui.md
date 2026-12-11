@@ -12,7 +12,7 @@ In this guide, you will gain hands-on experience generating an **AI video** insp
 
     * On the left sidebar, you’ll find various options. For this task, click on **Pods**. A **Pod** is essentially a container for your AI task where GPUs are rented for processing.
 
-    <figure><img src="../../.gitbook/assets/image (120).png" alt="" width="563"><figcaption></figcaption></figure>
+    <figure><img src="../../.gitbook/assets/image (141).png" alt="" width="563"><figcaption></figcaption></figure>
 2. **Create a New Pod**:
    * Click on **Deploy** to create a new Pod for your task.
    * In the list of available GPUs, select your favourite GPU.
@@ -21,7 +21,7 @@ In this guide, you will gain hands-on experience generating an **AI video** insp
 
     * From the list of available templates, select **Comfy UI**. This template is pre-configured with the necessary software for video generation, making the setup process easier.
 
-    <figure><img src="../../.gitbook/assets/image (121).png" alt="" width="563"><figcaption></figcaption></figure>
+    <figure><img src="../../.gitbook/assets/image (142).png" alt="" width="563"><figcaption></figcaption></figure>
 4. **Set Up Storage**:
    * In this step, you will define the storage options for your project:
      * **Image Source**: Select where your input image will come from (local upload or cloud storage).
@@ -41,7 +41,7 @@ In this guide, you will gain hands-on experience generating an **AI video** insp
 
     * In the Comfy UI interface, you’ll see several mainstream models. Since we want to generate a video from a single image, choose the **ByteDance Image-to-Video model**. This model is specifically designed for creating dynamic videos from still images, like the one you’ll be using for **Max**.
 
-    <figure><img src="../../.gitbook/assets/image (122).png" alt="" width="563"><figcaption></figcaption></figure>
+    <figure><img src="../../.gitbook/assets/image (143).png" alt="" width="563"><figcaption></figcaption></figure>
 
 ***
 
@@ -54,7 +54,7 @@ The workflow interface in Comfy UI is based on a node system, where each block r
     * The **Load Image** node allows you to upload your input image. This image will be the starting point for the video generation process.
     * **Upload** the image of **2017 Max vs. 2025 Max**.
 
-    <figure><img src="../../.gitbook/assets/image (124).png" alt="" width="563"><figcaption></figcaption></figure>
+    <figure><img src="../../.gitbook/assets/image (144).png" alt="" width="563"><figcaption></figcaption></figure>
 2. **Image to Video**:
    * This is the core node of the workflow. It takes the input image and creates the video by adding motion and visual effects.
    * **Model Select**: Choose the **ByteDance model** for video generation.
@@ -75,7 +75,7 @@ The workflow interface in Comfy UI is based on a node system, where each block r
    * Once you’ve configured the prompt and all settings, click **Run**.
    * The system will process the image and generate the video based on your input. Wait for the progress bar in the top right corner to turn **green**, which indicates the process is complete.
 
-<figure><img src="../../.gitbook/assets/image (125).png" alt="" width="155"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (145).png" alt="" width="155"><figcaption></figcaption></figure>
 
 1. **Download the Video**:
    * Once the video is generated, it will automatically be saved in **Persistent Storage** under the `/output` directory.

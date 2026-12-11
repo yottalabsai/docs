@@ -29,7 +29,7 @@ Before you begin, ensure you have the following:
 * Go to **Settings** → **Access Keys**
 * Copy our apu keys securely
 
-<figure><img src="../../.gitbook/assets/image (170).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (183).png" alt=""><figcaption></figcaption></figure>
 
 **3.Cursor IDE**
 

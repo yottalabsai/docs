@@ -1,8 +1,8 @@
-# Volume
+# Volumes
 
 ### Volumes List Page
 
-<figure><img src="../../.gitbook/assets/image (11).png" alt="" width="386"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (15).png" alt="" width="386"><figcaption></figcaption></figure>
 
 | Tab                 | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
 | ------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -12,7 +12,7 @@
 
 #### Table Columns
 
-<figure><img src="../../.gitbook/assets/image (12).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (16).png" alt=""><figcaption></figcaption></figure>
 
 | Column              | Description                                                                                                                                                         |
 | ------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -27,7 +27,7 @@
 
 #### + Create Button
 
-<figure><img src="../../.gitbook/assets/image (13).png" alt="" width="152"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (17).png" alt="" width="152"><figcaption></figcaption></figure>
 
 * **Location:** Top-right corner of the Volumes List page.
 * **Function:** Clicking this button reveals a dropdown menu with two options:
@@ -40,7 +40,7 @@
 
 Click **+ Create** → **Network Storage** to open the Create Network Storage dialog.
 
-<figure><img src="../../.gitbook/assets/image (14).png" alt="" width="528"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (18).png" alt="" width="528"><figcaption></figcaption></figure>
 
 | Field        | Required      | Description                                                                                                                                                             |
 | ------------ | ------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -63,7 +63,7 @@ Click **+ Create** → **Network Storage** to open the Create Network Storage di
 
 Click **+ Create** → **Cloud Storage** to open the Create Cloud Storage dialog.
 
-<figure><img src="../../.gitbook/assets/image (16).png" alt="" width="539"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (20).png" alt="" width="539"><figcaption></figcaption></figure>
 
 #### Dialog Fields (Cloud Storage)
 
@@ -90,11 +90,11 @@ You configure this through the **Persistent Storage** setting when launching a P
 
 * Navigate to **GPU Pods** or **Virtual Machines** and begin configuring a new instance.
 
-<figure><img src="../../.gitbook/assets/image (17).png" alt="" width="563"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (21).png" alt="" width="563"><figcaption></figcaption></figure>
 
 * In the launch configuration screen, locate the **Persistent Storage** section and enable the checkbox.
 
-<figure><img src="../../.gitbook/assets/image (18).png" alt="" width="563"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (22).png" alt="" width="563"><figcaption></figcaption></figure>
 
 * Select the **Storage Type**:
   * Network Storage volumes (block/file storage).

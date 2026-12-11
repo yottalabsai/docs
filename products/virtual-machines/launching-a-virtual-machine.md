@@ -1,16 +1,16 @@
 # Launching a Virtual Machine
 
-### Overview&#x20;
+### Overview
 
 YottaLabs provides an intuitive interface for launching virtual machines with powerful GPU resources. Whether you're training machine learning models, running scientific simulations, or performing data analysis, this platform makes it easy to configure the exact resources you need.
 
 ***
 
-<figure><img src="../../.gitbook/assets/image (204).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (214).png" alt=""><figcaption></figcaption></figure>
 
 #### 1. Region Selector
 
-<figure><img src="../../.gitbook/assets/image (205).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (215).png" alt=""><figcaption></figcaption></figure>
 
 **What it does:** Selects the geographic location where your virtual machine will be hosted.
 
@@ -23,7 +23,7 @@ YottaLabs provides an intuitive interface for launching virtual machines with po
 
 #### 2. Network Storage
 
-<figure><img src="../../.gitbook/assets/image (206).png" alt="" width="371"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (216).png" alt="" width="371"><figcaption></figcaption></figure>
 
 **What it does:** Configures persistent network-attached storage for your virtual machine.
 
@@ -39,7 +39,7 @@ YottaLabs provides an intuitive interface for launching virtual machines with po
 
 #### 3. VRAM Slider
 
-<figure><img src="../../.gitbook/assets/image (213).png" alt="" width="435"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (219).png" alt="" width="435"><figcaption></figcaption></figure>
 
 **What it does:** Filters instance types based on GPU memory (VRAM) requirements.
 
@@ -67,7 +67,7 @@ YottaLabs provides an intuitive interface for launching virtual machines with po
 
 RAM is the CPU's general-purpose workspace for running the OS and apps, while VRAM is the GPU's high-speed dedicated memory used exclusively for rendering textures, 3D graphics, and video frames. Essentially, RAM manages the "logic" of your computer, whereas VRAM handles the "visuals."
 
-&#x20;**For deep learning, a good rule of thumb is 2-4x your VRAM in system RAM.**
+**For deep learning, a good rule of thumb is 2-4x your VRAM in system RAM.**
 {% endhint %}
 
 **Why it matters:**
@@ -81,8 +81,6 @@ RAM is the CPU's general-purpose workspace for running the OS and apps, while VR
 #### Provider Selection
 
 Choose different GPU providers:
-
-
 
 ***
 
@@ -104,7 +102,7 @@ Choose different GPU providers:
 
 **Ubuntu 22.04 LTS**: Long-term support, most stabled configurations
 
-<figure><img src="../../.gitbook/assets/image (137).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (157).png" alt=""><figcaption></figcaption></figure>
 
 **Ubuntu 22.04 LTS** (shown above):
 

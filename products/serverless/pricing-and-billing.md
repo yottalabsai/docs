@@ -43,5 +43,4 @@ If a user deploys the following resources:
 * Navigate to **Billing** from the left menu.
 * The Billing page displays all Serverless usage and cost details, including per-worker hourly charges and historical summaries.
 
-<figure><img src="../../.gitbook/assets/image (190).png" alt=""><figcaption></figcaption></figure>
-
+<figure><img src="../../.gitbook/assets/image (201).png" alt=""><figcaption></figcaption></figure>

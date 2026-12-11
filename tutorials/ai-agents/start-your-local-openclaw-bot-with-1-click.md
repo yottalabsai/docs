@@ -20,7 +20,7 @@ This guide will illustrate how to deploy and use the OpenClaw-vLLM Docker image,
 {% hint style="info" %}
 If you use more/less GPUs, please alter here
 
-<img src="../../.gitbook/assets/image (168).png" alt="" data-size="original">
+<img src="../../.gitbook/assets/image (182).png" alt="" data-size="original">
 {% endhint %}
 
 * Docker or compatible container runtime

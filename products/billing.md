@@ -25,11 +25,11 @@ We support a variety of payment options for global accessibility:
 
 2. **Enter the amount you wish to top up**
 
-<figure><img src="../.gitbook/assets/image (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (2).png" alt=""><figcaption></figcaption></figure>
 
 3. **Select your preferred payment method and provide the required details**
 
-<figure><img src="../.gitbook/assets/image (2).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (3).png" alt=""><figcaption></figcaption></figure>
 
 4. **Confirm the payment to instantly add credit to your account**
 
@@ -42,7 +42,7 @@ We support a variety of payment options for global accessibility:
 
 **It's disabled by default.** To enable it, turn on the feature switch and adjust threshold amount and auto-pay amount. Hit "save" to save your preferences.
 
-<figure><img src="../.gitbook/assets/image (147).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (243).png" alt=""><figcaption></figcaption></figure>
 
 ## Low-Balance Alert
 
@@ -52,7 +52,28 @@ We support a variety of payment options for global accessibility:
 
 **It's disabled by default.** To enable it, turn on the feature switch and adjust the threshold. Hit "save" to save your preferences.
 
-<figure><img src="../.gitbook/assets/image (151).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (244).png" alt=""><figcaption></figcaption></figure>
+
+## Top Up Transactions
+
+You can view your recharge history in the **Top Up Transactions** section, including the date, payment method, amount, and currency of each transaction.
+
+Use the **Total**, **Card**, and **Crypto** tabs to filter transactions by payment method.
+
+<figure><img src="../.gitbook/assets/image (257).png" alt=""><figcaption></figcaption></figure>
+
+#### How to Get a Receipt
+
+Receipts are available for successful card payments.
+
+To get a receipt:
+
+1. Go to the **Top Up Transactions** section.
+2. Find the card payment you want to view.
+3. Click the **receipt icon** in the **Receipt** column.
+4. The receipt will open in a new browser tab, and a copy will be sent to the payer's email address at the same time.
+
+**Note:** Receipts are only available for successful card payments. Crypto payments do not provide receipts.
 
 ## Billing History
 
@@ -60,7 +81,7 @@ To track your transactions, see our **Billing History** board.
 
 Hit "Export" and a pdf file of your billing history will be downloaded.
 
-<figure><img src="../.gitbook/assets/image (152).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (245).png" alt=""><figcaption></figcaption></figure>
 
 Use the dropdown menu to filter your billing history based on different time periods. You can view the data of several options:
 
@@ -68,4 +89,4 @@ Use the dropdown menu to filter your billing history based on different time per
 2. **Week** – View billing data on a weekly basis.
 3. **Month** – View billing data on a monthly basis.
 
-<figure><img src="../.gitbook/assets/image (153).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (246).png" alt=""><figcaption></figcaption></figure>

@@ -16,9 +16,9 @@ When someone signs up using your unique referral link and fits our bonus conditi
 
 Click on the `share` button and share the referral link to your friends via X(Twitter), Facebook or Reddit.
 
-<figure><img src="../.gitbook/assets/image (182).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (250).png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/image (165).png" alt="" width="116"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (248).png" alt="" width="116"><figcaption></figcaption></figure>
 
 {% hint style="info" %}
 Each organization has one unique Referral Link that is permanently bound to that Org and cannot be changed.
@@ -28,7 +28,7 @@ Each organization has one unique Referral Link that is permanently bound to that
 
 When someone clicks your referral link and creates a new Yotta Labs account with a third-party account, they become your referred user. **Their account status so far is only `registered`  , not `valid` yet.**&#x20;
 
-<figure><img src="../.gitbook/assets/image (211).png" alt="" width="375"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (255).png" alt="" width="375"><figcaption></figcaption></figure>
 
 3. **Validation Requirements:**
 
@@ -45,7 +45,7 @@ Meanwhile, the referral's organization will receive **3 credits** as their bonus
 
 For specific bonus tiers, please refer to the image below.
 
-<figure><img src="../.gitbook/assets/image (193).png" alt="" width="501"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (252).png" alt="" width="501"><figcaption></figcaption></figure>
 
 The more people your invite, the more bonus you'll receive **until you reach an upper limit of 40 people!**&#x20;
 
@@ -53,7 +53,7 @@ The more people your invite, the more bonus you'll receive **until you reach an 
 
 Click the "Claim" button to convert your Available Bonus into usable compute credits. Once claimed, the amount moves to **Claimed Credits** and adds up to your organization's **Balance** on **Billing** pag&#x65;**.**
 
-<figure><img src="../.gitbook/assets/image (208).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (253).png" alt=""><figcaption></figcaption></figure>
 
 {% hint style="info" %}
 Remember, **Available Bonus + Compute Credits = Total Referral Bonus**.
@@ -63,7 +63,7 @@ Remember, **Available Bonus + Compute Credits = Total Referral Bonus**.
 
 You can check your the date, amount and currency of your past claiming at the **Claim History** part.
 
-<figure><img src="../.gitbook/assets/image (142).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (162).png" alt=""><figcaption></figcaption></figure>
 
 {% hint style="info" %}
 Anyone belong to the organization can share the link, and all bonus is earned and claimed within the organization account.
@@ -73,7 +73,7 @@ Anyone belong to the organization can share the link, and all bonus is earned an
 
 Your can check the total number and register dates of your referred users and whether they've become valid users at the **Referral Credit Claim History** page. Don't hesitate to reach out if they stuck in `registered` status!
 
-<figure><img src="../.gitbook/assets/image (212).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (256).png" alt=""><figcaption></figcaption></figure>
 
 ### Risk control policy
 

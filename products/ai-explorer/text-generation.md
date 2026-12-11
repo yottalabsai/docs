@@ -24,8 +24,8 @@ icon: text-height
 3. **Text Generation**: Users can input a **system prompt** to guide the model’s text generation. This can range from simple instructions to complex creative tasks, enabling the generation of tailored content like stories, articles, or professional text.
 4. **Flexible Usage**: Whether you're working on content creation, idea exploration, or integrating AI into your project, **Yotta Labs AI Explorer** provides unlimited possibilities. Customize the output settings and generate text that fits your specific needs, from structured responses to highly creative outputs.
 
-<figure><img src="../../.gitbook/assets/image (56).png" alt=""><figcaption><p>AI Explorer / Text</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (85).png" alt=""><figcaption><p>AI Explorer / Text</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/image (58).png" alt=""><figcaption><p>choose a AI text model</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (87).png" alt=""><figcaption><p>choose a AI text model</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/image (57).png" alt=""><figcaption><p>Input text to text</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (86).png" alt=""><figcaption><p>Input text to text</p></figcaption></figure>

@@ -251,7 +251,7 @@ else:
 
 > If the cell hangs on large files, interrupt the kernel and open the video directly from the JupyterLab file browser instead.
 
-<figure><img src="../../.gitbook/assets/image (64).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (235).png" alt=""><figcaption></figcaption></figure>
 
 {% file src="../../.gitbook/assets/1-0.mp4" %}
 

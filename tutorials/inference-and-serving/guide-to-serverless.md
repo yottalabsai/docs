@@ -54,13 +54,13 @@ Choose modes that matches your business logic:
 
 **GPU Selection:**
 
-<figure><img src="../../.gitbook/assets/image (30).png" alt="" width="563"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (63).png" alt="" width="563"><figcaption></figcaption></figure>
 
 You can specify the **GPU Type** (e.g. RTX 4090), **GPU Count** per worker (1–3), and **VRAM** requirements.
 
 #### **Step 4: Elastic Mechanism – Worker Lifecycle**
 
-<figure><img src="../../.gitbook/assets/image (31).png" alt="" width="563"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (64).png" alt="" width="563"><figcaption></figcaption></figure>
 
 * **Declarative Scaling:** If you set the target to 2 Workers, YottaLabs ensures 2 Workers are always running.
 * **Automatic Recovery:** If a Worker crashes/is terminated accidentally, the system will automatically spins up a new instance within seconds.
@@ -71,7 +71,7 @@ You can specify the **GPU Type** (e.g. RTX 4090), **GPU Count** per worker (1–
 
 Once the status changes to **Running**, YottaLabs generates a unique HTTPS URL. Copy the url provided in the box above.
 
-<figure><img src="../../.gitbook/assets/image (32).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (65).png" alt=""><figcaption></figcaption></figure>
 
 Use a `curl` command to test the service, for example:
 
@@ -92,4 +92,4 @@ curl -X POST "https://32tkdcwyscmx.yottadeos.com/v1/chat/completions" \
 
 A successful response confirms that the VLLM inference engine, Tokenizer, and CUDA acceleration path are all functioning correctly.
 
-<figure><img src="../../.gitbook/assets/image (34).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (66).png" alt=""><figcaption></figcaption></figure>

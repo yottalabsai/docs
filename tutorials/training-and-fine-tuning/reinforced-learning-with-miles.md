@@ -27,7 +27,7 @@ import os
 print(f"\n📁 Current directory: {os.getcwd()}")
 ```
 
-<figure><img src="../../.gitbook/assets/image (139).png" alt="" width="563"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (159).png" alt="" width="563"><figcaption></figcaption></figure>
 
 ***
 
@@ -150,7 +150,7 @@ else:
     print(f"✅ Model already exists at: {MODEL_PATH}")
 ```
 
-<figure><img src="../../.gitbook/assets/image (17) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (54).png" alt=""><figcaption></figcaption></figure>
 
 The dapo-math-17k dataset contains 17,000 math problems. Great for training our model to think mathematically.
 
@@ -165,7 +165,7 @@ else:
     print(f"✅ Training data already exists at: {TRAIN_DATA_PATH}")
 ```
 
-<figure><img src="../../.gitbook/assets/image (18) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (55).png" alt=""><figcaption></figcaption></figure>
 
 The AIME-2024 dataset will help us evaluate how well our model is learning. Think of it as the final exam.
 
@@ -180,7 +180,7 @@ else:
     print(f"✅ Evaluation data already exists at: {EVAL_DATA_PATH}")
 ```
 
-<figure><img src="../../.gitbook/assets/image (19) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (56).png" alt=""><figcaption></figcaption></figure>
 {% endstep %}
 
 {% step %}
@@ -388,7 +388,7 @@ print(f"   • {TRAINING_CONFIG['n_samples_per_prompt']} samples per prompt")
 print(f"   • Total samples per rollout: {TRAINING_CONFIG['rollout_batch_size'] * TRAINING_CONFIG['n_samples_per_prompt']}")
 ```
 
-<figure><img src="../../.gitbook/assets/image (20).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (57).png" alt=""><figcaption></figcaption></figure>
 {% endstep %}
 
 {% step %}

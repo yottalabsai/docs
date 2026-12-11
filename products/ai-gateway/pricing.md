@@ -6,15 +6,15 @@ AI Gateway aggregates various types of models, including LLM language models, te
 
 * LLM models are billed based on the number of tokens consumed, divided into two dimensions: input and output;Some LLM models (such as GLM series) support context caching, with cached tokens billed at a lower cached unit price.
 
-<figure><img src="../../.gitbook/assets/image (21).png" alt="" width="411"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (226).png" alt="" width="411"><figcaption></figcaption></figure>
 
 * Text-to-image models are generally billed based on the number of images generated; some models have tiered pricing based on resolution, like 1k, 2k or 4k.
 
-<figure><img src="../../.gitbook/assets/image (23).png" alt="" width="329"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (227).png" alt="" width="329"><figcaption></figcaption></figure>
 
 * Image/Text-to-video models are billed based on the duration (in seconds) of the generated video. Some also has tier pricing based on resolution and existence of audio.
 
-<figure><img src="../../.gitbook/assets/image (25).png" alt="" width="500"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (228).png" alt="" width="500"><figcaption></figcaption></figure>
 
 ### 2. Model Pricing Examples
 

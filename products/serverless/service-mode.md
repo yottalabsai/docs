@@ -12,7 +12,7 @@ We provide **three Service Modes** for Serverless:
 
 #### **Queue**
 
-<figure><img src="../../.gitbook/assets/image (97).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (121).png" alt=""><figcaption></figcaption></figure>
 
 * The Queue mode provides **high-availability, scalable asynchronous task processing**.
 * Built on a microservices architecture, it supports dynamic scaling and is ideal for workloads that require processing a large volume of async tasks.
