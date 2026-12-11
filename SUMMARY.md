@@ -35,11 +35,6 @@
   * [Volumes](products/storage/volumes.md)
 * [AI Gateway](products/ai-gateway/README.md)
   * [Pricing](products/ai-gateway/pricing.md)
-* [AI Explorer](products/ai-explorer/README.md)
-  * [Text Generation](products/ai-explorer/text-generation.md)
-  * [Image Generation](products/ai-explorer/image-generation.md)
-  * [Audio Generation](products/ai-explorer/audio-generation.md)
-  * [Pricing](products/ai-explorer/pricing.md)
 * [Inference](products/inference/README.md)
   * [Serverless Inference with LLM](products/inference/serverless-inference-with-llm.md)
   * [Serverless Inference with Image Generation models](products/inference/serverless-inference-with-image-generation-models.md)
@@ -120,22 +115,3 @@
 * [SkyPilot](tutorials/skypilot/README.md)
   * [Getting started with YottaLabs on SkyPilot](tutorials/skypilot/getting-started-with-yottalabs-on-skypilot.md)
   * [Training a simple MNIST model on YottaLabs with SkyPilot](tutorials/skypilot/training-a-simple-mnist-model-on-yottalabs-with-skypilot.md)
-
-## Technology
-
-* [Parallelism Strategies](technology/parallelism-strategies.md)
-* [Decentralized Scheduling](technology/decentralized-scheduling.md)
-* [Memory Optimization](technology/memory-optimization.md)
-* [Proactive Communication](technology/proactive-communication.md)
-* [Fault Tolerance](technology/fault-tolerance.md)
-* [Computation Validation](technology/computation-validation.md)
-* [White Paper](https://yottalabs.ai/whitepaper)
-
-## TOKENOMICS
-
-* [Overview](tokenomics/overview.md)
-* [Payment & Fee](tokenomics/payment-and-fee.md)
-* [Staking](tokenomics/staking.md)
-* [GPU Incentive](tokenomics/gpu-incentive.md)
-* [Community](tokenomics/community.md)
-* [Governance](tokenomics/governance.md)
